@@ -1,15 +1,11 @@
-# Gupta Physiotherapy website (design preview)
+# Gupta Physiotherapy website
 
-A one-page website concept for Gupta Physiotherapy, Sagar, in English and Hindi.
+Website of Gupta Physiotherapy, Sagar, Madhya Pradesh, in English and Hindi.
 
-**This is not the clinic's official website.** The clinic has not approved it yet.
+Live at https://aditya-krishna09.github.io/guptaphysiotherapy/
 
-## Before launch
+## Keeping it up to date
 
-- Get Dr. M P Gupta's approval for the photos, videos, qualifications and medical text.
-- Confirm the fee, opening hours and WhatsApp number.
-- Replace the Justdial video links with the clinic's original files (see `VIDEO` in `index.html`).
-- Update the Google rating.
-- Remove the yellow preview strip and the `noindex` line in `index.html`.
-
-Clinic details are in the `CLINIC` block near the end of `index.html`. Hours, phone numbers and the fee also appear in the page text, so update both.
+- Clinic details are in the `CLINIC` block near the end of `index.html`. Hours, phone numbers and the fee also appear in the page text, so update both.
+- Videos stream from the clinic's Justdial gallery. To host them here, add the original files and change the `VIDEO` block.
+- The Google rating is typed in by hand (December 2026). Update it now and then.

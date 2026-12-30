@@ -118,6 +118,8 @@ body{padding-bottom:58px}.dock{display:grid;grid-template-columns:1fr 1fr;positi
 @media(max-width:1080px){header{z-index:40}.burger{order:9;display:grid;gap:5px;align-content:center;justify-items:center;width:46px;height:46px;border:1px solid #b9c5d6;border-radius:50%;background:#fff;cursor:pointer}.burger i{width:18px;height:2px;border-radius:2px;background:var(--navy);transition:transform .25s,opacity .2s}
 .burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger[aria-expanded=true] i:nth-child(2){opacity:0}.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 nav.open{display:grid;position:absolute;left:0;right:0;top:100%;background:#fff;padding:8px 20px 16px;box-shadow:0 18px 30px -16px rgba(20,26,66,.4)}nav.open a{line-height:52px;border-radius:0;padding:0;border-bottom:1px solid var(--line)}nav.open a:last-child{border:0}}
+.brand b{white-space:nowrap}
+@media(max-width:640px){.brand{font-size:1.2rem}.lang{width:70px}.burger{flex:none}}
 #vbox p a{color:#fff;font-weight:650}
 </style>
 </head>

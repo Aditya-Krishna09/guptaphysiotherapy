@@ -1,6 +1,6 @@
 # Gupta Physiotherapy website
 
-Website of Gupta Physiotherapy, Sagar, Madhya Pradesh, in English and Hindi.
+Website of Gupta Physiotherapy Fitness Centre, Sagar, Madhya Pradesh, in English and Hindi.
 
 Live at https://aditya-krishna09.github.io/guptaphysiotherapy/
 

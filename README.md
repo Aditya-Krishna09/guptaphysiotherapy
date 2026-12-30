@@ -8,4 +8,4 @@ Live at https://aditya-krishna09.github.io/guptaphysiotherapy/
 
 - Clinic details are in the `CLINIC` block near the end of `index.html`. Hours, phone numbers and the fee also appear in the page text, so update both.
 - Videos stream from the clinic's Justdial gallery. To host them here, add the original files and change the `VIDEO` block.
-- The Google rating is typed in by hand (December 2026). Update it now and then.
+- Ratings in the reviews section are typed in by hand (December 2026). Update them now and then.
